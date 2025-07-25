@@ -60,3 +60,31 @@
 2. **AI Tools Used:**
    - GitHub Copilot was used for code suggestions and documentation
    - Changes were reviewed and modified manually to ensure security and best practices
+
+# API Documentation and Screenshots
+
+Here are examples of all API endpoints in action:
+
+1. **Health Check** (`GET /`)
+   ![Health Check](images/1.png)
+
+2. **Get All Users** (`GET /users`)
+   ![Get All Users](images/2.png)
+
+3. **Get User by ID** (`GET /user/{id}`)
+   ![Get User](images/3.png)
+
+4. **Create User** (`POST /users`)
+   ![Create User](images/4.png)
+
+5. **Update User** (`PUT /user/{id}`)
+   ![Update User](images/5.png)
+
+6. **Delete User** (`DELETE /user/{id}`)
+   ![Delete User](images/6.png)
+
+7. **Search Users** (`GET /search?name={name}`)
+   ![Search Users](images/7.png)
+
+8. **User Login** (`POST /login`)
+   ![User Login](images/8.png)
